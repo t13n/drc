@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hesap Silme Talebi — Dynamic Run Club</title>
+<meta name="description" content="Dynamic Run Club hesabınızı ve verilerinizi silme talebi.">
+<meta name="theme-color" content="#0B0B0C">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,600;0,700;0,800;1,800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body data-title-tr="Hesap Silme Talebi — Dynamic Run Club" data-title-en="Delete Your Account — Dynamic Run Club">
+
+<header class="site">
+  <div class="bar">
+    <a class="brand" href="index.html">
+      <span class="stripes sm"><i></i><i></i><i></i><i></i></span>
+      Dynamic <em>Run Club</em>
+    </a>
+    <nav>
+      <a href="index.html" data-lang="tr">Ana sayfa</a>
+      <a href="index.html" data-lang="en">Home</a>
+      <div class="lang">
+        <button data-set-lang="tr" aria-pressed="true">TR</button>
+        <button data-set-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main class="legal"><div class="wrap">
+
+<h1 data-lang="tr">Hesap Silme Talebi</h1>
+<h1 data-lang="en">Delete Your Account</h1>
+
+<p data-lang="tr">Hesabınızı en hızlı şekilde uygulama içinden silebilirsiniz:
+<strong>Profil → Ayarlar → Hesabımı sil</strong>. Uygulamaya erişemiyorsanız aşağıdaki
+formu kullanın.</p>
+<p data-lang="en">The fastest way to delete your account is inside the app:
+<strong>Profile → Settings → Delete my account</strong>. If you cannot access the app,
+use the form below.</p>
+
+<h2 data-lang="tr">Silindiğinde ne olur</h2>
+<h2 data-lang="en">What happens when you delete</h2>
+<table>
+  <tr><th data-lang="tr">Silinen veriler</th><th data-lang="en">Deleted</th>
+      <th data-lang="tr">Saklanan veriler</th><th data-lang="en">Retained</th></tr>
+  <tr>
+    <td data-lang="tr">Ad soyad, e-posta, telefon, profil fotoğrafı, doğum yılı, cinsiyet, acil durum bilgileri, giriş bilgileriniz, bildirim anahtarınız ve varsa kaptan profiliniz.</td>
+    <td data-lang="en">Name, email, phone, profile photo, birth year, gender, emergency contact, your login, your push token and your captain profile if you had one.</td>
+    <td data-lang="tr">Geçmiş yoklama ve puan kayıtları, kimliğinizle ilişkilendirilemeyecek biçimde anonim olarak saklanır. Bunun sebebi, geçmiş dönemlerin sıralamalarının ve diğer üyelerin derecelerinin değişmemesidir. Ayrıca onay kayıtları mevzuat gereği tutulur.</td>
+    <td data-lang="en">Past attendance and point records are kept in anonymised form that cannot be linked back to you. This is so that past standings — and other members' placings — do not change. Consent records are also retained as required by law.</td>
+  </tr>
+</table>
+
+<p data-lang="tr">Talebiniz alındıktan sonra hesabınız derhal kullanım dışı bırakılır ve
+<strong>30 gün</strong> içinde kalıcı olarak anonimleştirilir. Bu süre içinde fikrinizi
+değiştirirseniz bize yazarak işlemi durdurabilirsiniz.</p>
+<p data-lang="en">Once we receive your request your account is deactivated immediately and
+permanently anonymised within <strong>30 days</strong>. If you change your mind during that
+window, email us and we will stop the process.</p>
+
+<form class="consent" id="delete-form">
+  <div class="field">
+    <label for="d-email"><span data-lang="tr">Hesabınızın e-posta adresi</span><span data-lang="en">Your account email</span></label>
+    <input type="email" id="d-email" name="email" required autocomplete="email">
+    <p class="hint"><span data-lang="tr">Kimliğinizi doğrulayabilmemiz için hesabınızda kayıtlı adresi yazın.</span><span data-lang="en">Use the address registered on your account so we can verify it is you.</span></p>
+  </div>
+  <div class="field">
+    <label for="d-reason"><span data-lang="tr">Sebep (isteğe bağlı)</span><span data-lang="en">Reason (optional)</span></label>
+    <textarea id="d-reason" name="reason" rows="3"></textarea>
+  </div>
+  <label class="check">
+    <input type="checkbox" name="confirm" required>
+    <span data-lang="tr">Hesabımın ve kişisel verilerimin yukarıda açıklandığı şekilde silinmesini talep ediyorum. Bu işlemin geri alınamaz olduğunu anlıyorum.</span>
+    <span data-lang="en">I request the deletion of my account and personal data as described above. I understand this cannot be undone.</span>
+  </label>
+  <button class="btn btn-danger" type="submit">
+    <span data-lang="tr">Silme talebi gönder</span><span data-lang="en">Send deletion request</span>
+  </button>
+  <div class="status" role="status" aria-live="polite"></div>
+</form>
+
+<p class="hint" style="margin-top:24px" data-lang="tr">Form çalışmazsa
+<a href="mailto:INFO@EXAMPLE.COM?subject=Hesap%20silme%20talebi">INFO@EXAMPLE.COM</a>
+adresine &ldquo;Hesap silme talebi&rdquo; konusuyla yazabilirsiniz.</p>
+<p class="hint" style="margin-top:24px" data-lang="en">If the form does not work, email
+<a href="mailto:INFO@EXAMPLE.COM?subject=Account%20deletion%20request">INFO@EXAMPLE.COM</a>
+with the subject &ldquo;Account deletion request&rdquo;.</p>
+
+</div></main>
+
+<footer class="site">
+  <div class="wrap cols">
+    <div>
+      <span class="stripes sm" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      <p style="margin-top:14px">Dynamic Run Club</p>
+    </div>
+    <div>
+      <h4 data-lang="tr">Yasal</h4><h4 data-lang="en">Legal</h4>
+      <a href="gizlilik.html" data-lang="tr">Gizlilik Politikası</a>
+      <a href="gizlilik.html" data-lang="en">Privacy Policy</a>
+      <a href="kvkk.html" data-lang="tr">KVKK Aydınlatma Metni</a>
+      <a href="kvkk.html" data-lang="en">Data Protection Notice</a>
+      <a href="acik-riza.html" data-lang="tr">Açık Rıza Metni</a>
+      <a href="acik-riza.html" data-lang="en">Explicit Consent</a>
+    </div>
+    <div>
+      <h4 data-lang="tr">Hesap</h4><h4 data-lang="en">Account</h4>
+      <a href="hesap-silme.html" data-lang="tr">Hesap silme talebi</a>
+      <a href="hesap-silme.html" data-lang="en">Delete your account</a>
+      <a href="mailto:INFO@EXAMPLE.COM">INFO@EXAMPLE.COM</a>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/site.js"></script>
+</body>
+</html>

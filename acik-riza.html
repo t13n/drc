@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Açık Rıza Metni — Dynamic Run Club</title>
+<meta name="description" content="Dynamic Run Club açık rıza metni ve onay formu.">
+<meta name="theme-color" content="#0B0B0C">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,600;0,700;0,800;1,800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body data-title-tr="Açık Rıza Metni — Dynamic Run Club" data-title-en="Explicit Consent — Dynamic Run Club">
+
+<header class="site">
+  <div class="bar">
+    <a class="brand" href="index.html">
+      <span class="stripes sm"><i></i><i></i><i></i><i></i></span>
+      Dynamic <em>Run Club</em>
+    </a>
+    <nav>
+      <a href="index.html" data-lang="tr">Ana sayfa</a>
+      <a href="index.html" data-lang="en">Home</a>
+      <div class="lang">
+        <button data-set-lang="tr" aria-pressed="true">TR</button>
+        <button data-set-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main class="legal"><div class="wrap">
+<div class="meta">
+  <span data-lang="tr">Sürüm <strong>1.0</strong> · Yürürlük tarihi: <span class="fill">[GG.AA.YYYY]</span> · Veri sorumlusu: <span class="fill">[Kulüp / Dernek resmi unvanı]</span>, <span class="fill">[adres]</span></span>
+  <span data-lang="en">Version <strong>1.0</strong> · Effective: <span class="fill">[DD.MM.YYYY]</span> · Data controller: <span class="fill">[legal entity name]</span>, <span class="fill">[address]</span></span>
+</div>
+<h1 data-lang="tr">Açık Rıza Metni</h1>
+<h1 data-lang="en">Explicit Consent</h1>
+
+<p data-lang="tr">Aşağıdaki onaylar isteğe bağlıdır ve birbirinden bağımsızdır. Hiçbirini
+onaylamadan da kulübe üye olabilir ve uygulamayı kullanabilirsiniz. Verdiğiniz onayı
+dilediğiniz zaman uygulama içinden veya
+<a href="mailto:INFO@EXAMPLE.COM">INFO@EXAMPLE.COM</a> adresine yazarak geri
+alabilirsiniz.</p>
+<p data-lang="en">The consents below are optional and independent of one another. You can
+join the club and use the app without granting any of them. You may withdraw a consent at
+any time from within the app or by emailing
+<a href="mailto:INFO@EXAMPLE.COM">INFO@EXAMPLE.COM</a>.</p>
+
+<p data-lang="tr">Bu sayfayı uygulamayı kullanmadan onay vermek isteyen üyeler için
+sunuyoruz. Onayınız, verdiğiniz e-posta adresi, metin sürümü ve zaman damgasıyla birlikte
+kaydedilir.</p>
+<p data-lang="en">This page exists for members who prefer to give consent without using the
+app. Your consent is recorded together with the email address you provide, the document
+version and a timestamp.</p>
+
+<form class="consent" id="consent-form">
+  <div class="field">
+    <label for="c-name"><span data-lang="tr">Ad Soyad</span><span data-lang="en">Full name</span></label>
+    <input type="text" id="c-name" name="full_name" required autocomplete="name">
+  </div>
+  <div class="field">
+    <label for="c-email"><span data-lang="tr">E-posta</span><span data-lang="en">Email</span></label>
+    <input type="email" id="c-email" name="email" required autocomplete="email">
+    <p class="hint"><span data-lang="tr">Kulüp kaydınızdaki e-posta adresini yazın.</span><span data-lang="en">Use the email on your club record.</span></p>
+  </div>
+
+  <label class="check">
+    <input type="checkbox" data-doc="kvkk_notice" data-version="1.0" required>
+    <span data-lang="tr"><strong>Zorunlu.</strong> <a href="kvkk.html">KVKK Aydınlatma Metni</a>&rsquo;ni okudum.</span>
+    <span data-lang="en"><strong>Required.</strong> I have read the <a href="kvkk.html">Data Protection Notice</a>.</span>
+  </label>
+  <label class="check">
+    <input type="checkbox" data-doc="privacy" data-version="1.0" required>
+    <span data-lang="tr"><strong>Zorunlu.</strong> <a href="gizlilik.html">Gizlilik Politikası</a>&rsquo;nı okudum ve kabul ediyorum.</span>
+    <span data-lang="en"><strong>Required.</strong> I have read and accept the <a href="gizlilik.html">Privacy Policy</a>.</span>
+  </label>
+  <label class="check">
+    <input type="checkbox" data-doc="explicit_consent" data-version="1.0">
+    <span data-lang="tr"><strong>İsteğe bağlı.</strong> Koşu sırasında acil durum yaşanması hâlinde kullanılmak üzere <strong>acil durum ve sağlık bilgilerimin</strong> (özel nitelikli kişisel veri) işlenmesine açık rıza veriyorum.</span>
+    <span data-lang="en"><strong>Optional.</strong> I give explicit consent to the processing of my <strong>emergency and health information</strong> (special category data) for use in a medical emergency during a run.</span>
+  </label>
+  <label class="check">
+    <input type="checkbox" data-doc="photo_usage" data-version="1.0">
+    <span data-lang="tr"><strong>İsteğe bağlı.</strong> Kulüp etkinliklerinde çekilen ve içinde yer aldığım <strong>fotoğraf ve videoların</strong> kulübün sosyal medya hesaplarında ve uygulamada paylaşılmasına rıza veriyorum.</span>
+    <span data-lang="en"><strong>Optional.</strong> I consent to <strong>photos and videos</strong> of me taken at club events being shared on the club's social media and in the app.</span>
+  </label>
+  <label class="check">
+    <input type="checkbox" data-doc="marketing" data-version="1.0">
+    <span data-lang="tr"><strong>İsteğe bağlı.</strong> Kulüp duyuruları dışında <strong>tanıtım ve kampanya</strong> içerikli bildirim ve e-posta almak istiyorum.</span>
+    <span data-lang="en"><strong>Optional.</strong> I would like to receive <strong>promotional</strong> notifications and emails beyond club announcements.</span>
+  </label>
+
+  <button class="btn btn-primary" type="submit">
+    <span data-lang="tr">Onayımı kaydet</span><span data-lang="en">Record my consent</span>
+  </button>
+  <div class="status" role="status" aria-live="polite"></div>
+</form>
+
+</div></main>
+
+<footer class="site">
+  <div class="wrap cols">
+    <div>
+      <span class="stripes sm" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      <p style="margin-top:14px">Dynamic Run Club</p>
+    </div>
+    <div>
+      <h4 data-lang="tr">Yasal</h4><h4 data-lang="en">Legal</h4>
+      <a href="gizlilik.html" data-lang="tr">Gizlilik Politikası</a>
+      <a href="gizlilik.html" data-lang="en">Privacy Policy</a>
+      <a href="kvkk.html" data-lang="tr">KVKK Aydınlatma Metni</a>
+      <a href="kvkk.html" data-lang="en">Data Protection Notice</a>
+      <a href="acik-riza.html" data-lang="tr">Açık Rıza Metni</a>
+      <a href="acik-riza.html" data-lang="en">Explicit Consent</a>
+    </div>
+    <div>
+      <h4 data-lang="tr">Hesap</h4><h4 data-lang="en">Account</h4>
+      <a href="hesap-silme.html" data-lang="tr">Hesap silme talebi</a>
+      <a href="hesap-silme.html" data-lang="en">Delete your account</a>
+      <a href="mailto:INFO@EXAMPLE.COM">INFO@EXAMPLE.COM</a>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/site.js"></script>
+</body>
+</html>
